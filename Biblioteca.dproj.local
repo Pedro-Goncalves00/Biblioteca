@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+  <Transactions>
+    <Transaction>2026/03/12 20:23:03.782,=C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/03/12 20:23:27.397,C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\uPrincipal.pas=C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/03/12 20:23:27.397,C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\uPrincipal.dfm=C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2026/03/12 20:23:38.745,C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\Biblioteca.dproj=C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\Project2.dproj</Transaction>
+    <Transaction>2026/03/12 20:24:10.806,=C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/03/12 20:24:24.323,C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\uConexao.pas=C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/03/12 20:24:24.323,C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\uConexao.dfm=C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2026/03/12 20:24:34.093,C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\Conexao.pas=C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\uConexao.pas</Transaction>
+    <Transaction>2026/03/12 20:24:34.093,C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\Conexao.dfm=C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\uConexao.dfm</Transaction>
+    <Transaction>2026/03/12 20:41:16.732,=C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2026/03/12 20:41:47.159,C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\frmCadastro.pas=C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2026/03/12 20:41:47.159,C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\frmCadastro.dfm=C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\Unit2.dfm</Transaction>
+    <Transaction>2026/03/12 20:41:56.163,C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\frmPrincipal.dfm=C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\uPrincipal.dfm</Transaction>
+    <Transaction>2026/03/12 20:41:56.163,C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\frmPrincipal.pas=C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\uPrincipal.pas</Transaction>
+    <Transaction>2026/03/13 06:04:59.423,C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\uDM.dfm=C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\Conexao.dfm</Transaction>
+    <Transaction>2026/03/13 06:04:59.423,C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\uDM.pas=C:\Users\Pedro Henrique\Documents\Embarcadero\Studio\Projects\Conexao.pas</Transaction>
+  </Transactions>
+</BorlandProject>
